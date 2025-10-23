@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patient Portal Dashboard</title>
+    <!-- Font Import: Asap for clean, modern look -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Asap:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google Material Symbols (Rounded style) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="nav-content">
+        <a href="#" class="logo">
+          <span class="material-symbols-rounded">medical_services</span>
+          <span class="brand-text">HealthCare Portal</span>
+        </a>
+        <div class="user-menu">
+          <div class="user-info">
+            <div class="user-details">
+              <strong>Lina Al-Mansour</strong>
+              <span>Patient ID: 90210</span>
+            </div>
+            <div class="user-pic-small" style="width: 3rem; height: 3rem;">
+                <img
+                  src="https://i.pravatar.cc/80?img=23"
+                  alt="Avatar of Dr. Fatima"
+                  class="rounded-circle me-3"
+                />
+              </div>
+          </div>
+          <button class="btn-secondary">
+            <span class="material-symbols-rounded">logout</span>
+            Logout
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="dashboard-grid">
+        <!-- Left Column: Patient Sidebar -->
+        <div class="sidebar">
+          <!-- Welcome/Summary Card -->
+          <div class="card">
+            <div class="patient-summary">
+              <div class="user-pic-small">
+                <img
+                  src="https://i.pravatar.cc/80?img=23"
+                  alt="Avatar of Dr. Fatima"
+                  class="rounded-circle me-3"
+                />
+              </div>
+              <h2
+               
+              >
+                Lina Al-Mansour
+              </h2>
+              <p >
+                90210 | Female | 35 Years Old
+              </p>
+            </div>
+
+            <h3
+              class="grid-header-sm"
+            >
+              Contact & Vitals
+            </h3>
+            <ul class="patient-info-list">
+              <li class="info-item">
+                <span class="label">Primary Care:</span>
+                <span class="value">Dr. Al-Fahad</span>
+              </li>
+              <li class="info-item">
+                <span class="label">Blood Type:</span>
+                <span class="value">O+</span>
+              </li>
+              <li class="info-item">
+                <span class="label">Height/Weight:</span>
+                <span class="value">170 cm / 68 kg</span>
+              </li>
+              <li class="info-item">
+                <span class="label">Allergies:</span>
+                <span class="value badge danger" style="padding: 0.2rem 0.5rem"
+                  >Penicillin</span
+                >
+              </li>
+              <li class="info-item">
+                <span class="label">Phone:</span>
+                <span class="value">+966 50 XXXX 123</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Action Card -->
+          <div class="card">
+            <h3
+              class="grid-header-sm"
+
+            >
+              Quick Actions
+            </h3>
+            <div
+              style="display: flex; flex-direction: column; gap: var(--space-2)"
+            >
+              <button class="btn-secondary" style="color: var(--brand)">
+                <span class="material-symbols-rounded">event</span>
+                Book New Appointment
+              </button>
+              <button class="btn-secondary">
+                <span class="material-symbols-rounded">download</span>
+                Download Medical Report
+              </button>
+              <button class="btn-secondary" style="color: var(--brand-2)">
+                <span class="material-symbols-rounded">attach_money</span>
+                Pay Pending Bills
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Main Content -->
+        <div class="main-content">
+          <!-- 1. Appointments Section -->
+          <section class="card">
+            <h2 class="grid-header">Upcoming Appointments</h2>
+            <ul class="appointment-list">
+              <!-- Upcoming Appointment 1 -->
+              <li class="appointment-item">
+                <div class="appt-date">
+                  <strong>25</strong>
+                  <span>OCT</span>
+                </div>
+                <div class="appt-details">
+                  <div class="reason">Routine Annual Check-up</div>
+                  <div class="doctor">Dr. Ahmad Al-Fahad (Primary Care)</div>
+                </div>
+                <span class="badge info">Scheduled</span>
+              </li>
+
+              <!-- Upcoming Appointment 2 -->
+              <li class="appointment-item">
+                <div class="appt-date">
+                  <strong>02</strong>
+                  <span>NOV</span>
+                </div>
+                <div class="appt-details">
+                  <div class="reason">Follow-up: Migraine Management</div>
+                  <div class="doctor">Dr. Sara Bakri (Neurology)</div>
+                </div>
+                <span class="badge info">Scheduled</span>
+              </li>
+            </ul>
+          </section>
+
+          <!-- 2. Prescriptions Section -->
+          <section>
+            <h2 class="grid-header">Current Prescriptions</h2>
+            <div class="prescription-grid">
+              <!-- Prescription Card 1 -->
+              <div class="card prescription-card">
+                <div class="med-info">
+                  <span class="med-name">Metformin</span>
+                  <span class="med-dosage">500 mg daily</span>
+                </div>
+                <p class="med-details">
+                  **Refill Status:**
+                  <span class="badge success">Ready for Refill</span>
+                </p>
+                <p class="med-details">
+                  **Instructions:** Take once daily with breakfast. Do not skip
+                  a dose.
+                </p>
+                <div class="med-fill-date">Last Filled: Sep 10, 2025</div>
+              </div>
+
+              <!-- Prescription Card 2 -->
+              <div class="card prescription-card">
+                <div class="med-info">
+                  <span class="med-name">Sumatriptan</span>
+                  <span class="med-dosage">50 mg PRN</span>
+                </div>
+                <p class="med-details">
+                  **Refill Status:**
+                  <span class="badge warning">Low Supply</span>
+                </p>
+                <p class="med-details">
+                  **Instructions:** Take at the onset of a migraine. Max 2 doses
+                  in 24 hrs.
+                </p>
+                <div class="med-fill-date">Last Filled: Aug 15, 2025</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 3. Medical History Section -->
+          <section class="card">
+            <h2 class="grid-header">Medical History</h2>
+            <div class="history-table-wrapper">
+              <table class="history-table">
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Condition</th>
+                    <th>Treatment</th>
+                    <th>Physician</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Jan 2025</td>
+                    <td>Seasonal Flu</td>
+                    <td>Supportive care, Antivirals</td>
+                    <td>Dr. Al-Fahad</td>
+                  </tr>
+                  <tr>
+                    <td>Dec 2024</td>
+                    <td>Annual Physical</td>
+                    <td>Routine labs, Wellness discussion</td>
+                    <td>Dr. Al-Fahad</td>
+                  </tr>
+                  <tr>
+                    <td>May 2023</td>
+                    <td>Acute Migraine Diagnosis</td>
+                    <td>Sumatriptan prescription, lifestyle changes</td>
+                    <td>Dr. Bakri</td>
+                  </tr>
+                  <tr>
+                    <td>Feb 2022</td>
+                    <td>Broken Wrist</td>
+                    <td>Casting, Physical Therapy</td>
+                    <td>Dr. Zayani (Orthopedics)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      © 2025 HealthCare Portal. All patient data secured and encrypted.
+    </footer>
+  </body>
+</html>
